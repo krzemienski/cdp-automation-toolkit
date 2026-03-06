@@ -1,0 +1,26 @@
+{
+  "name": "cdp-automation-toolkit",
+  "version": "0.1.0",
+  "description": "Chrome DevTools Protocol automation framework for performance profiling, memory snapshots, and network interception",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["cdp", "chrome-devtools", "performance", "profiling", "automation"],
+  "author": "Nick Krzemienski",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/krzemienski/cdp-automation-toolkit"
+  },
+  "dependencies": {
+    "chrome-remote-interface": "^0.33.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
